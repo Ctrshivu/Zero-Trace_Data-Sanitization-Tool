@@ -1,1 +1,1 @@
-# Zero-Trace---Data-Sanitization-Tool
+# Zero-Trace - Data-Sanitization-Tool
